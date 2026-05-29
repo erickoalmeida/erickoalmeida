@@ -17,7 +17,7 @@
   <li><a href="https://github.com/erickoalmeida/wikipediaerick">Wikipedia</a></li>
   <li><a href="https://github.com/erickoalmeida/meuhtml">Meu primeiro html</a></li>
   <li><a href="https://github.com/erickoalmeida/led-rgb">Pesquisa:Led for RGB</a></li>
-  <li><a href="https://github.com/erickoalmeida/led-rgb">POO: Minecraft Poções</a></li>
+  <li><a href="https://github.com/erickoalmeida/POO-Projeto">POO: Minecraft Poções</a></li>
 </ul>
 <h2>📌 Midias Sociais:</h2>
 <a href="https://www.linkedin.com/in/erick-oliveira-de-almeida-a36023350/"><img src="https://www.vikingcamps.com/wp-content/uploads/2024/01/linkedin-logo-linkedin-icon-transparent-free-png.webp" height="70px" width="70px"></a>
