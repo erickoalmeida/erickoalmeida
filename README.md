@@ -9,6 +9,7 @@
   <img src="https://cdn.freebiesupply.com/logos/thumbs/2x/arduino-1-logo.png" height="45px" widght="45px">
   <img src="https://img.icons8.com/color/512/python--v2.png" height="50px" widght="50px">
   <img alt="Git-Icon-1788C" src="https://github.com/user-attachments/assets/0360894f-c466-469c-9c6a-2ed24a8e25c3" height="40px"; widght="40px";>
+  <img height="45px" alt="Markdown-Icon" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Markdown-mark.svg/3840px-Markdown-mark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail">
 </div>
 <h2>📌 Meus Projetos:</h2>
 <ul>
