@@ -1,5 +1,5 @@
 <h1>Olá, meu nome é Erick Oliveira!</h1>
-<h3><a href="https://www.linkedin.com/in/erick-oliveira-de-almeida-a36023350/">Sou estudante do 2° ano, informática. Campus PAAS, IFRN</a>. Tenho como objetivo acadêmico estudar Análise e Desenvolvimento de Sistemas (ADS).</h3>
+<h3><a href="https://www.linkedin.com/in/erick-oliveira-de-almeida-a36023350/">Sou estudante do 3° ano, informática. Campus PAAS, IFRN</a>. Tenho como objetivo acadêmico estudar Análise e Desenvolvimento de Sistemas (ADS).</h3>
 
 <h2>📌 Linguagens Aproveitadas:</h2>
 <p align="center">
