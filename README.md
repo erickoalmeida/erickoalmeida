@@ -20,7 +20,7 @@
   <li><a href="https://github.com/erickoalmeida/tailwind-mercadolivre">Projeto: e-commerce</a></li>
   <li><a href="https://github.com/erickoalmeida/wikipediaerick">Wikipedia</a></li>
   <li><a href="https://github.com/erickoalmeida/meuhtml">Meu primeiro html</a></li>
-  <li><a href="https://github.com/erickoalmeida/led-rgb">Pesquisa:Led for RGB</a></li>
+  <li><a href="https://github.com/erickoalmeida/led-rgb">Pesquisa: Led for RGB</a></li>
   <li><a href="https://github.com/erickoalmeida/POO-Projeto">POO: Minecraft Poções</a></li>
 </ul>
 
